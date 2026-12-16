@@ -7,7 +7,6 @@ matplotlib
 seaborn
 langchain_text_splitters
 langchain
-chromadb
 tiktoken
 pypdf
 langchain_openai
@@ -15,3 +14,4 @@ langchain-community
 langchain_chroma
 langchain
 langchain-core
+wikipedia
